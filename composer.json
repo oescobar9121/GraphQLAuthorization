@@ -1,0 +1,23 @@
+{
+    "name": "oescobar/module-graphql-authorization",
+    "version": "1.0.0",
+    "description": "Module that adds token validation to GraphQL",
+    "type": "magento2-module",
+    "license": "GPL-3.0",
+    "authors": [
+        {
+            "name": "Osvaldo Escobar Arrieta",
+            "email": "oescobar2101@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "OEscobar\\GraphQLAuthorization\\": ""
+        }
+    }
+}
